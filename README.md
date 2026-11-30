@@ -6,9 +6,9 @@
 
 ##  About Me
 
-I’m a 3rd-year Artificial Intelligence student at ENSIA who loves turning logic into intelligent software.
+I’m a 3rd-year Artificial Intelligence student at ENSIA.
 
-My path started in a mathematical high school, where I graduated with a Baccalaureate in Mathematics. That foundation shapes the way I think about everything: models, algorithms, and systems. With the mathematical rigor it gave me, I entered ENSIA, the École Nationale Supérieure d’Intelligence Artificielle, where I began turning math and problem-solving into real tools.
+My path started in a mathematical high school. That foundation shapes the way I think about everything: models, algorithms, and systems. With the mathematical rigor it gave me, I entered ENSIA, the École Nationale Supérieure d’Intelligence Artificielle, where I began turning math and problem-solving into real tools.
 
 Today I live at the intersection of three things:
 
@@ -20,7 +20,6 @@ Today I live at the intersection of three things:
 
 ##  Artificial Intelligence (My Main Focus)
 
-AI is where I spend most of my time: understanding how **mathematics, data, and software engineering** combine to solve real-world problems.
 
 <div align="center">
 
