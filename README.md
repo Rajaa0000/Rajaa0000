@@ -36,6 +36,16 @@ Today I live at the intersection of three things:
 
 
 ---
+##  Full-Stack Development
+
+I build complete web applications, from the database to the pixel, with a focus on **clean architecture, performance, and great UX**.
+
+-  **Frontend:** React, Next.js, Tailwind CSS
+-  **Backend:** Django, Django REST Framework
+-  **Databases:** PostgreSQL, SQLite
+-  **Mobile:** Dart (Flutter-style apps)
+
+---
 
 ##  Competitive Programming & Problem Solving
 
@@ -57,16 +67,6 @@ Problem solving and DSA are something I love talking about. It started as an obl
 
 ---
 
-##  Full-Stack Development
-
-I build complete web applications, from the database to the pixel, with a focus on **clean architecture, performance, and great UX**.
-
--  **Frontend:** React, Next.js, Tailwind CSS
--  **Backend:** Django, Django REST Framework
--  **Databases:** PostgreSQL, SQLite
--  **Mobile:** Dart (Flutter-style apps)
-
----
 
 ##  Tech Stack
 
