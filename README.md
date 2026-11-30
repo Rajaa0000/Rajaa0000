@@ -90,26 +90,7 @@ Problem solving and DSA are something I love talking about. It started as an obl
 
 </div>
 
----
 
-##  System Design
-
-I'm fascinated by how large-scale systems are built: **scalable backend architecture, API design, caching, and data flow**. I'm learning to think beyond "does it work?" toward "does it work for a million users?"
-
----
-
-##  Currently Learning
-
-|  📖 Topic |
-|---|
-|  Deep learning with PyTorch |
-|  Advanced backend engineering |
-|  Scalable systems & system design |
-|  AI integration into real products |
-|  Harder algorithms & DP on LeetCode |
-
-
----
 
 ## 🤝 Let's Connect
 
@@ -127,6 +108,5 @@ I'm fascinated by how large-scale systems are built: **scalable backend architec
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
