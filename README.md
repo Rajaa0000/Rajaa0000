@@ -32,7 +32,8 @@ My interests lie at the intersection of Artificial Intelligence, Software Engine
 <img src="https://skillicons.dev/icons?i=django,postgres,sqlite,git,github&perline=5" />
 
 </div>
----
+
+
 
 ##  Artificial Intelligence (My Main Focus)
 
