@@ -6,66 +6,11 @@
 
 ##  About Me
 
-I’m a 3rd-year Artificial Intelligence student at ENSIA.
+I'm a third-year Artificial Intelligence engineering student at ENSIA (École Nationale Supérieure d'Intelligence Artificielle), interested in building software that solves real-world problems.
 
-My path started in a mathematical high school. That foundation shapes the way I think about everything: models, algorithms, and systems. With the mathematical rigor it gave me, I entered ENSIA, the École Nationale Supérieure d’Intelligence Artificielle, where I began turning math and problem-solving into real tools.
-
-Today I live at the intersection of three things:
-
->  **AI & Machine Learning** (the core of what I do)
->  **Competitive Programming & Algorithms**
->  **Full-Stack Engineering** (so my AI ideas become real products)
+My interests lie at the intersection of Artificial Intelligence, Software Engineering, and Algorithmic Problem Solving. I enjoy understanding how things work under the hood, experimenting with algorithms, and turning ideas into functional applications. 
 
 ---
-
-##  Artificial Intelligence (My Main Focus)
-
-
-<div align="center">
-
-</div>
-
-| Library | What I use it for |
-|---|---|
-|  **NumPy** | Vectorized math, linear algebra, building algorithms from scratch |
-|  **Pandas** | Data cleaning, exploration, feature engineering |
-|  **Matplotlib** | Visualizing data, training curves, and results |
-|  **scikit-learn** | Classical ML: regression, classification, clustering, model evaluation |
-|  **PyTorch** | Neural networks, deep learning, training loops |
-
-
-
----
-##  Full-Stack Development
-
-I build complete web applications, from the database to the pixel, with a focus on **clean architecture, performance, and great UX**.
-
--  **Frontend:** React, Next.js, Tailwind CSS
--  **Backend:** Django, Django REST Framework
--  **Databases:** PostgreSQL, SQLite
--  **Mobile:** Dart (Flutter-style apps)
-
----
-
-##  Competitive Programming & Problem Solving
-
-Problem solving and DSA are something I love talking about. It started as an obligation, a way to strengthen my profile. Over time it became something essential: it makes me feel like I’m truly using my brain. The dopamine after a long stretch of hard thinking, when the solution finally clicks, is powerful, and I can guarantee it’s one of the best feelings there is.
-
-<div align="center">
-
-<a href="https://leetcode.com/u/chahinez2006/">
-  <img src="https://leetcard.jacoblin.cool/chahinez2006?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
-</a>
-
-</div>
-
- *The goal: not just to get accepted, but to find the cleanest, most efficient solution.*
-
-👉 [**Visit my LeetCode profile**](https://leetcode.com/u/chahinez2006/)
-
----
-
-
 ##  Tech Stack
 
 <div align="center">
@@ -87,10 +32,44 @@ Problem solving and DSA are something I love talking about. It started as an obl
 <img src="https://skillicons.dev/icons?i=django,postgres,sqlite,git,github&perline=5" />
 
 </div>
+---
+
+##  Artificial Intelligence (My Main Focus)
+
+Exploring machine learning algorithms, data processing, model development, and deep learning. I enjoy understanding the mathematics behind algorithms and implementing them to solve practical problems.
 
 
+---
+##  Full-Stack Development
 
-## 🤝 Let's Connect
+Developing full-stack applications, designing REST APIs, working with relational databases, and building software with maintainability and usability in mind.
+-  **Frontend:** React, Next.js, Tailwind CSS
+-  **Backend:** Django, Django REST Framework
+-  **Databases:** PostgreSQL, SQLite
+-  **Mobile:** Dart (Flutter-style apps)
+
+---
+
+##  Competitive Programming & Problem Solving
+
+Practicing data structures and algorithms, analyzing computational complexity, and tackling problems that require logical and mathematical thinking.
+
+<div align="center">
+
+<a href="https://leetcode.com/u/chahinez2006/">
+  <img src="https://leetcard.jacoblin.cool/chahinez2006?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+</a>
+
+</div>
+
+ *The goal: not just to get accepted, but to find the cleanest, most efficient solution.*
+
+ [**Visit my LeetCode profile**](https://leetcode.com/u/chahinez2006/)
+
+---
+
+
+##  Let's Connect
 
 <div align="center">
 
