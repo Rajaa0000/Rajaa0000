@@ -33,11 +33,7 @@ Today I live at the intersection of three things:
 |  **scikit-learn** | Classical ML: regression, classification, clustering, model evaluation |
 |  **PyTorch** | Neural networks, deep learning, training loops |
 
-**What I enjoy exploring**
--  Supervised and unsupervised learning
--  Neural networks and deep learning fundamentals
--  The math behind the models: linear algebra, probability, optimization
--  AI integration: putting models behind real APIs and web apps
+
 
 ---
 
