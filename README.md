@@ -1,5 +1,5 @@
 <!-- HEADER BANNER -->
-<div align="center">
+<div >
   <h1 >Chahinez Habouchi </h1>
 </div>
 
