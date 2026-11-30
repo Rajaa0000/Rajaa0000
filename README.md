@@ -49,8 +49,6 @@ I build complete web applications, from the database to the pixel, with a focus 
 
 ##  Competitive Programming & Problem Solving
 
-Solving problems is my favorite way to sharpen my mind. I’ve solved 200+ LeetCode problems, mainly in Python and C++, covering arrays, strings, hash maps, two pointers, sliding window, recursion, binary search, trees, graphs, and dynamic programming.
-
 Problem solving and DSA are something I love talking about. It started as an obligation, a way to strengthen my profile. Over time it became something essential: it makes me feel like I’m truly using my brain. The dopamine after a long stretch of hard thinking, when the solution finally clicks, is powerful, and I can guarantee it’s one of the best feelings there is.
 
 <div align="center">
