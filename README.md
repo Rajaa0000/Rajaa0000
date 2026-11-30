@@ -34,6 +34,7 @@ My interests lie at the intersection of Artificial Intelligence, Software Engine
 </div>
 
 
+--- 
 
 ##  Artificial Intelligence (My Main Focus)
 
@@ -62,8 +63,6 @@ Practicing data structures and algorithms, analyzing computational complexity, a
 </a>
 
 </div>
-
- *The goal: not just to get accepted, but to find the cleanest, most efficient solution.*
 
  [**Visit my LeetCode profile**](https://leetcode.com/u/chahinez2006/)
 
